@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Task Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <div class="kanban-app">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <span class="logo">
+                    <svg class="kanban-logo-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="4" width="4" height="16" rx="2" fill="#635FC7"/>
+                        <rect x="9" y="4" width="4" height="16" rx="2" fill="#635FC7"/>
+                        <rect x="16" y="4" width="4" height="16" rx="2" fill="#A8A4FF"/>
+                    </svg>
+                    <span class="logo-text">kanban</span>
+                </span>
+            </div>
+            <nav class="sidebar-nav">
+                <div class="sidebar-label">ALL BOARDS (3)</div>
+                <ul>
+                    <li class="active"><img src="icon-board.svg" class="icon-board" alt="board icon"><span>Platform Launch</span></li>
+                    <li><img src="icon-board.svg" class="icon-board" alt="board icon"><span>Marketing Plan</span></li>
+                    <li><img src="icon-board.svg" class="icon-board" alt="board icon"><span>Roadmap</span></li>
+                    <li class="create-board"><img src="icon-board.svg" class="icon-board" alt="board icon"><i class="fa-solid fa-plus"></i> <span>Create New Board</span></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="theme-toggle-row">
+                    <i class="fa-solid fa-moon"></i>
+                    <label class="switch">
+                        <input type="checkbox" class="toggle-theme">
+                        <span class="slider"></span>
+                    </label>
+                    <i class="fa-solid fa-sun"></i>
+                </div>
+                <button class="hide-sidebar"><i class="fa-solid fa-eye-slash"></i> Hide Sidebar</button>
+            </div>
+        </aside>
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Platform Launch</h1>
+                <button class="add-task"><i class="fa-solid fa-plus"></i> Add New Task</button>
+            </header>
+            <section class="kanban-board">
+                <!-- Columns will be rendered here by JS -->
+            </section>
+        </main>
+    </div>
+    <div class="modal-overlay" style="display:none;"></div>
+    <script src="app.js"></script>
+</body>
+</html>
